@@ -108,7 +108,7 @@ PolypVision uses the **Kvasir-SEG Dataset**, containing 1,000 gastrointestinal p
 
 Large processed datasets and trained model checkpoints are stored separately from this GitHub repository.
 
-**Google Drive:** [Access PolypVision ML Assets](Add_Later)
+**Google Drive:** (https://drive.google.com/drive/folders/1RPrJ1SXFF9FdNrR8Kxng6l2TukGQTqSF?usp=sharing)
 
 #### Required Files
 
@@ -483,7 +483,7 @@ We sincerely thank **Mr. Subhajit Das** for his guidance, valuable suggestions, 
 
 ### Repository
 
-- **GitHub repository:** 
+- **GitHub repository:** https://github.com/sudipta396/PolypVision
 
 ---
 
