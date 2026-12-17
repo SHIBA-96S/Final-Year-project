@@ -488,3 +488,8 @@ We sincerely thank **Mr. Subhajit Das** for his guidance, valuable suggestions, 
 ---
 
 *PolypVision is a final-year academic project developed at Brainware University.*
+
+contributer 1-sudipta chakraboty
+contributer 2-Bristi Mahanta
+contributer 3- Shibnath sahoo
+contributer 4- Toufik islam 
