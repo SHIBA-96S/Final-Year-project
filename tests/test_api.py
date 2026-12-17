@@ -1,5 +1,5 @@
 import os
-import requests
+import requests  # pyright: ignore[reportMissingModuleSource]
 
 BASE_URL = "http://127.0.0.1:8000"
 
